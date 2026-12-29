@@ -18,7 +18,7 @@ spec:
       containers:
         - name: wisecow
           # CI/CD replaces this tag with the new commit SHA on every deploy
-          image: ghcr.io/YOUR_GITHUB_USERNAME/wisecow:latest
+          image: ghcr.io/dikshasingh2022002Dikshasingh/wisecow:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 4499
